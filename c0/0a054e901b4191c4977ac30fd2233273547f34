@@ -1,0 +1,9 @@
+Verified+1: OpenBMC CI <openbmcbump-ci@yahoo.com>
+Code-Review+2: Shawn McCarney <shawnmm@us.ibm.com>
+Submitted-by: Shawn McCarney <shawnmm@us.ibm.com>
+Submitted-at: Thu, 03 Dec 2026 16:18:41 +0000
+Reviewed-on: https://gerrit.openbmc.org/c/openbmc/phosphor-power/+/97645
+Comments-Total: 4
+Comments-Unresolved: 1
+Project: openbmc/phosphor-power
+Branch: refs/heads/master
